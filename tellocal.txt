@@ -10,6 +10,7 @@ KTV MUSIC, https://mumbai-edge.smartplaytv.in/KTVMUSIC/index.m3u8
 KTV COMEDY, https://mumbai-edge.smartplaytv.in/KTVCOMEDY/index.m3u8
 KTV FOLK, https://mumbai-edge.smartplaytv.in/KTVFOLK/index.m3u8
 SITI CABLE, https://vvsolutions-server14.in/siticablefolk_32/video.m3u8
+CITY CABLE, https://vvsolutions-server14.in/siticable/video.m3u8
 KTV ENTERTAINMENT, https://mumbai-edge.smartplaytv.in/KTVENT/index.m3u8
 Shreya Music, https://mumbai-edge.smartplaytv.in/ShreyasMusic/index.m3u8
 SSLC Music,https://mumbai-edge.smartplaytv.in/SSLCMusic/index.m3u8
