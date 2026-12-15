@@ -219,6 +219,7 @@ Shashwatha TV, https://shashwatha.com/hls/shashwatha/1streport.m3u8
 FREEDOM TV, https://freedomtv.in/live/freedomtv/index.m3u8
 Sambrama TV, https://shashwatha.com/hls/shashwatha/sambrama.m3u8
 SHINE KANADA, https://cloud.dndcommunication.in/shinekannada/shinekannada/playlist.m3u8
+Nellaitv, https://stream.onecloudlive.in/nellaitv/nellaitv/index.m3u8
 
 MALAYALAM,#genre#
 MN MEDIA, https://live.skystream.in/live/newmedia2924/index.m3u8
