@@ -1,11 +1,6 @@
-TRACE NETWORK,#genre#
-
-
 #EXTM3U
 
 #EXTINF:-1 tvg-id="TRACE_TOCA" tvg-name="Trace Toca" tvg-logo="https://media.umbraco.io/trace-backoffice/aisj3x2s/01_2024_trace-_eng_tv-channels-logos-with-zone-inclusion_trace-toca_-angola-c-verde-mozambique_1200x800_v1.jpg" group-title="Trace Network",Trace Toca
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://trace.plus/
 https://channels.trace.plus/Traceprod/TOCA/abr.m3u8
 
 #EXTINF:-1 tvg-id="TRACE_BRAZUCA" tvg-name="Trace Brazuca" tvg-logo="https://media.umbraco.io/trace-backoffice/srvpyki2/01_2024_trace-_pt_tv-channels-logos-with-zone-inclusion_trace-brasil-brasil__1200x800_v1.png" group-title="Trace Network",Trace Brazuca
