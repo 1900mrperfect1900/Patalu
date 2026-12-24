@@ -179,7 +179,6 @@ SV6, https://mumbai-edge.smartplaytv.in/SV6/index.m3u8
 News Adda, https://mumbai-edge.smartplaytv.in/NewsAdda/index.m3u8
 Super Fine Movies Telugu,https://supflm-telugu.cdn.runn.tv/runntv/stream/suptel/playlist.m3u8
 
-SATILLITE,#genre#
 ETV HD, https://d10e3zmc81rrji.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_HD_H264-4_cloud_in/index.m3u8
 ETV CINEMA HD, https://d9cjzj20aa5ed.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_CINEMA_H264-5_cloud_in/index.m3u8
 ETV PLUS HD, https://d2qbg25361k63d.cloudfront.net/7d95c8f44ab14e1196e5c2df9189b33a/etvL76H6.m3u8
@@ -197,7 +196,6 @@ MUSIC BEATS, https://mumbai-edge.smartplaytv.in/musicbeats/index.m3u8
 SINDHURA MUSIC, https://mumbai-edge.smartplaytv.in/SindhuraTV/index.m3u8
 SINDHURA NEW, https://vvsolutions-server12.in/sindhuratv_2/video.m3u8
 SINDHURA KANADA, https://vvsolutions-server12.in/sindhuranews_1/video.m3u8
-SINDHURA KANADA TV,https://mumbai-edge.smartplaytv.in/SindhuraNews/index.m3u8
 NANDHI KANADA TV,https://vvsolutions-server11.in/nanditv_10/video.m3u8
 JK KANADA TV,http://account18.livebox.co.in/jktvkannadahls/live.m3u8
 REPUBLIC KANADA TV,https://mumbai-edge.smartplaytv.in/republickannada/index.m3u8
