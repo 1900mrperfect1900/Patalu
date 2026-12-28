@@ -1,2 +1,11 @@
 Music,#genre#
 360 Tunes, https://dash3.antik.sk/live/test_360_tunebox_medium_atk/playlist.m3u8
+4 Music, https://musichls.persiana.live/hls/stream.m3u8
+Activa Music, https://streamtv.mediasector.es/hls/activatv/index.m3u8
+Air connect TV, https://tv.airconnectradio.com/live.m3u8
+Altra TV, https://tv.alterna.ar/web/live.m3u8
+Atomic Music, https://atomic.streamnet.ro/atomictv.m3u8
+Audiokiss, https://master.tucableip.com/audiokisstv/index.m3u8
+BarazTV, https://eco.streams.ovh:8081/barazatv/tracks-v1a1/mono.m3u8
+Bridge, http://178.134.1.158:8081/BRIDGE/index.m3u8
+CMC, https://stream.cmctv.hr:49998/cmc/live.m3u8
