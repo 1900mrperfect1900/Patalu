@@ -1,2 +1,2 @@
-
+Music,#genre#
 360 Tunes, https://dash3.antik.sk/live/test_360_tunebox_medium_atk/playlist.m3u8
