@@ -4,8 +4,9 @@ KTV BHAKTHI, https://mumbai-edge.smartplaytv.in/KTVBHAKTHI/index.m3u8
 VIZAG LOCAL, https://edmediahub.in/vizaglocaltv/index.m3u8
 KCN MUSIC, https://cloud.kcncable.in/hls/kcnmusic/index.m3u8
 DS 9 Music,https://mumbai-edge.smartplaytv.in/Ds9music/index.m3u8
-GEETV Music,https://mumbai-edge.smartplaytv.in/GeeMusic/index.m3u8
-BCT Music,https://mumbai-edge.smartplaytv.in/BCTMusic/index.m3u8
+GEETV Music, https://mumbai-edge.smartplaytv.in/GeeMusic/index.m3u8
+BCT Music, https://mumbai-edge.smartplaytv.in/BCTMusic/index.m3u8
+BCT Music, http://cache.internode.co.in:6081/BCTMusic/index.m3u8 
 KTV MUSIC, https://mumbai-edge.smartplaytv.in/KTVMUSIC/index.m3u8
 KTV COMEDY, https://mumbai-edge.smartplaytv.in/KTVCOMEDY/index.m3u8
 KTV FOLK, https://mumbai-edge.smartplaytv.in/KTVFOLK/index.m3u8
@@ -67,6 +68,7 @@ RV FLOCK TV,https://vvsolutions-server14.in/siticablemovies_31/video.m3u8
 SLN NEWS,https://vvsolutions-server11.in/slnnews_2/video.m3u8
 MAA TELANGANA,http://telanganatv.phoenixcreations.online:1935/telanganatv/telanganatv/chunklist_w1691683123.m3u8
 E69 News,https://mumbai-edge.smartplaytv.in/E69News/index.m3u8
+E6 TV, https://amigofx.com:1936/e6tv/e6tv/playlist.m3u8
 Akshara Banjara,https://vvsolutions-server11.in/aksharabanjara_50/video.m3u8
 Akshara News,https://vvsolutions.in/aksharanews/aksharanews.m3u8
 JEE TV,https://vvsolutions.in/aplocaltv/aplocaltv.m3u8
@@ -79,8 +81,10 @@ VICTORY MEDIA,http://cache.internode.co.in:6081/victoriaMedia/index.m3u8
 CHITTOOR TV HD,https://server.streamwell.in/hls/chittoortvhd.m3u8
 SATYA INFOCUS,https://vstechs.in/PTP/ssp/index.m3u8
 S90 TV,https://mumbai-edge.smartplaytv.in/S90News/index.m3u8
+NEW TV TELUGU, http://newtvtelugu.phoenixcreations.online/newtvtelugu/newtvtelugu/tracks-v1a1/index.m3u8
 TV6 TELUGU,https://mumbai-edge.smartplaytv.in/TV6/index.m3u8
 DBR, http://telugusolutions.in:8088/dbr12/dbr12.m3u8
+ABM MOVIES, http://streamcp.logosys.cloud:1935/bcnchannel/bcnchannel/chunklist_w1043016966.m3u8
 BCT Classic,https://mumbai-edge.smartplaytv.in/BCTClassic/index.m3u8
 BCT Movies,https://mumbai-edge.smartplaytv.in/BCTMovies/index.m3u8
 Shreyas TV,https://mumbai-edge.smartplaytv.in/ShreyasTV/index.m3u8
@@ -107,6 +111,7 @@ SREE NEWS,https://vvsolutions.in/sreenews/sreenews.m3u8
 YSR TV,https://vvsolutions.in/ysrtv/ysrtv.m3u8
 I VIEW,https://mumbai-edge.smartplaytv.in/IVIEW/index.m3u8
 N24 NEWS,https://mumbai-edge.smartplaytv.in/N24NEWS/index.m3u8
+NS TV, https://nstv.co.in/nstv/index.m3u8
 AN TV,https://mars.streambridge.link:8052/telugu/antv/index.m3u8
 TV 6,https://mumbai-edge.smartplaytv.in/TV6/index.m3u8
 PS NEWS,https://mumbai-edge.smartplaytv.in/PSNEWS/index.m3u8
@@ -129,6 +134,7 @@ BJ TV,https://mumbai-edge.smartplaytv.in/BJTV/index.m3u8
 RK Bhathi,https://mumbai-edge.smartplaytv.in/RKBhakthiTV/index.m3u8
 RKTV,https://mumbai-edge.smartplaytv.in/RKTV/index.m3u8
 Vinodam HD,https://mumbai-edge.smartplaytv.in/VinodamHD/index.m3u8
+Vinodam HD, http://cache.internode.co.in:6081/VinodamHD/index.m3u8
 Deccan Today Telugu,https://mumbai-edge.smartplaytv.in/DeccanToday/index.m3u8
 Bahujana News TV,https://mumbai-edge.smartplaytv.in/BahujanaTV/index.m3u8
 Food & Health,https://mumbai-edge.smartplaytv.in/FAndH/index.m3u8
