@@ -1,21 +1,21 @@
 #EXTM3U
 #EXTINF:24,Bathukamma TV
 #EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/BathukammaTV/tracks-v1a1/mono.m3u8
-#EXTINF:0,Sun Gemini TV
+http://cache.internode.co.in:6081/BathukammaTV/index.m3u8
+#EXTINF:0,Sun Gemini
 #EXTVLCOPT:network-caching=1000
 https://livestream4.sunnxt.com/a1a61fa1811c4d20a5c2d5e14cdc0cd2/GeminiTVB_IN_index.mpd
 #EXTINF:0,ETV Telugu
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; Build/SP1A.210812.016)
 #EXTVLCOPT:network-caching=1000
-https://2025.telegram-akshaybk29.workers.dev/channel?id=55
+http://cdn.pishow.tv/live/933/master.m3u8
 #EXTINF:0,Star Maa
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; Build/SP1A.210812.016)
 #EXTVLCOPT:network-caching=1000
 http://cdn.pishow.tv/live/937/master.m3u8
 #EXTINF:0,Zee Telugu
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; Build/SP1A.210812.016)
 #EXTVLCOPT:network-caching=1000
-http://cdn.pishow.tv/live/1564/master.m3u8
+https://d75dqofg5kmfk.cloudfront.net/bpk-tv/Zeetelgu/default/manifest.mpd
 #EXTINF:0,Sun Gemini Movies
 #EXTVLCOPT:network-caching=1000
 https://livestream.sunnxt.com/6a59979ff0044fd3b6e0cb85d6f44432/GeminiMoviesB_IN_index.mpd
@@ -28,12 +28,9 @@ https://livestream.sunnxt.com/167c40e9521b470b87b4cf921fd0e146/GeminiComedyB_IN_
 #EXTINF:0,Sun Gemini Life
 #EXTVLCOPT:network-caching=1000
 https://livestream.sunnxt.com/a4b4f71a8b4344f3a280e906657a517a/GeminiLifeB_IN_index.mpd
-#EXTINF:0,Jogulamba TV
+#EXTINF:0,ETV Life
 #EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/JogulambaTV/tracks-v1a1/mono.m3u8
-#EXTINF:0,ETV  Life
-#EXTVLCOPT:network-caching=1000
-https://d15mjojxgag4el.cloudfront.net/b149e4ea70324b9d9c1fbc11e09e6459/index_3.m3u8
+https://d2dgecfolnmfcv.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_LIFE_H264-5_cloud_in/index.m3u8
 #EXTINF:0,DD Saptagiri 
 #EXTVLCOPT:network-caching=1000
 https://d2lk5u59tns74c.cloudfront.net/out/v1/26e915d6d12b4a06822c5e33c088ed56/index.m3u8
@@ -42,7 +39,7 @@ https://d2lk5u59tns74c.cloudfront.net/out/v1/26e915d6d12b4a06822c5e33c088ed56/in
 https://cdn.pishow.tv/ott/live/21/master.m3u8
 #EXTINF:0,DD Sports
 #EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/DDSportsHD/index.m3u8
+https://cdn.pishow.tv/ott/live/1161/master.m3u8
 #EXTINF:0,Sun Gemini Music
 #EXTVLCOPT:network-caching=1000
 https://livestream.sunnxt.com/52b94f70c6e64692b2497f5023b629cd/GeminiMusicB_IN_index.mpd
@@ -52,7 +49,7 @@ https://livestream.sunnxt.com/52b94f70c6e64692b2497f5023b629cd/GeminiMusicB_IN_i
 http://cdn.pishow.tv/live/951/master.m3u8
 #EXTINF:0,Etv Music
 #EXTVLCOPT:network-caching=1000
-https://diy3vq1irs76a.cloudfront.net/78e9244a64104ef48987207cea0cf20b/index_4.m3u8
+https://d7exlqr5z2drf.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_ABHIRUCHI_H264-5_cloud-in/index.m3u8
 #EXTINF:0,ETV Beats
 #EXTVLCOPT:network-caching=1000
 https://cc-szivnms4rlah6.akamaized.net/WWBI/Amagi/ETV_Music_IN/720p-cc/index.m3u8
@@ -62,27 +59,15 @@ https://cc-wie8j8y69d2uy.akamaized.net/WWBI/Amagi/ETV_Comedy_IN/720p-cc/index.m3
 #EXTINF:0,ETV Josh
 #EXTVLCOPT:network-caching=1000
 https://cc-uyh1ow5zouoio.akamaized.net/WWBI/Amagi/ETV_Josh_IN/720p-cc/index.m3u8
-#EXTINF:0,KTV Comedy
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/KTVCOMEDY/tracks-v1a1/mono.m3u8
-#EXTINF:0,KTV Folk
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/KTVFOLK/tracks-v1a1/mono.m3u8
-#EXTINF:0,Devi Cable Channel
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/DeviCable/tracks-v1a1/mono.m3u8
-#EXTINF:0, Bathukamma Cinamalu 
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/FAndH/tracks-v1a1/mono.m3u8
 #EXTINF:0,D4 Channel
 #EXTVLCOPT:network-caching=1000
 https://sharsolution.in/d4.m3u8
 #EXTINF:0,SSLC Janapadalu
 #EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/Janapadalu/tracks-v1a1/mono.m3u8
+http://cache.internode.co.in:6081/Janapadalu/index.m3u8
 #EXTINF:0,2 Telugu 
 #EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/2Telugu/tracks-v1a1/mono.m3u8
+http://cache.internode.co.in:6081/2Telugu/index.m3u8
 #EXTINF:0,Tolly TV
 #EXTVLCOPT:network-caching=1000
 https://sofast-lg.vgcdn.net/sofastplayout/2b9e9368-4803-4a2b-94c5-3c8c07e3a130_0_HLS/bitrate2.m3u8
@@ -100,9 +85,8 @@ https://yupplivegcpusa.yuppcdn.net/100823/smil:etvcinema.smil/playlist.m3u8?hdnt
 #EXTVLCOPT:network-caching=1000
 http://cdn.pishow.tv/live/947/master.m3u8
 #EXTINF:0,Zee Cinemalu
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
 #EXTVLCOPT:network-caching=1000
-http://cdn.pishow.tv/live/1545/master.m3u8
+https://d75dqofg5kmfk.cloudfront.net/bpk-tv/Zeecinemalu/default/manifest.mpd
 #EXTINF:0,Star Maa Gold
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; Build/SP1A.210812.016)
 #EXTVLCOPT:network-caching=1000
@@ -110,9 +94,6 @@ http://cdn.pishow.tv/live/949/master.m3u8
 #EXTINF:0,VV Movies
 #EXTVLCOPT:network-caching=1000
 https://allchannels.in/live/vvmovies_100/tracks-v1a1/mono.m3u8
-#EXTINF:0,TATA PLAY 
-#EXTVLCOPT:network-caching=1000
-https://m3u-iptv.github.io/iptv/streams/TataPlay.m3u8
 #EXTINF:0,Mahaa Max
 #EXTVLCOPT:network-caching=1000
 https://d1msejlow1t3l4.cloudfront.net/fta/mahaamax/chunks.m3u8
@@ -122,15 +103,9 @@ https://samitaorigin.tangotv.in/STUDIOONEPLUS/SAMITAORIGIN/tracks-v1a1/mono.m3u8
 #EXTINF:0,Vissa TV
 #EXTVLCOPT:network-caching=1000
 https://mumt07.tangotv.in/zHjX9OFlVISSATV/tracks-v1a1/mono.m3u8
-#EXTINF:0,Devi Kathalu
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/DeviKathalu/tracks-v1a1/mono.m3u8
 #EXTINF:0,Mahaa Bhakti
 #EXTVLCOPT:network-caching=1000
 https://d1msejlow1t3l4.cloudfront.net/fta/mahaabhakti/chunks.m3u8
-#EXTINF:0,Sai TV Telugu
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/SaiTV/tracks-v1a1/mono.m3u8
 #EXTINF:0,Bhakthi TV
 #EXTVLCOPT:network-caching=1000
 https://cdn.pishow.tv/ott/live/397/master.m3u8
@@ -140,33 +115,18 @@ https://mumt01.tangotv.in/O5aw8Zn3HINDUDHARMAM/index.m3u8
 #EXTINF:0,Calvary TV
 #EXTVLCOPT:network-caching=1000
 https://cdn.pishow.tv/ott/live/963/master.m3u8
-#EXTINF:0,CVR Health
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/CVRHealth/index.m3u8
 #EXTINF:0,CVR OM Spiritual
 #EXTVLCOPT:network-caching=1000
 https://yuppnimrestreammum.akamaized.net/181224/smil:cvrom1.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:0,Aastha Telugu
 #EXTVLCOPT:network-caching=1000
 https://aasthaott.akamaized.net/110923/smil:aasthatelugu.smil/chunklist_b1928000.m3u8
-#EXTINF:0,KTV Bhakthi
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/KTVBHAKTHI/tracks-v1a1/mono.m3u8
-#EXTINF:0,Darshanam
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/darshanambhakthi/tracks-v1a1/mono.m3u8
 #EXTINF:0,SVBC
 #EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/SVBC/tracks-v1a1/mono.m3u8
-#EXTINF:0,Divyavani TV 
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/Divyavani/index.m3u8
+https://player.mslivestream.net/telugu/5d076e5c3d34cb8bb08e54a4bb7e223e.sdp/playlist.m3u8
 #EXTINF:0,Nireekshana TV
 #EXTVLCOPT:network-caching=1000
 https://cdn.pishow.tv/ott/live/965/master.m3u8
-#EXTINF:0,PMC Telugu 
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/PMC/index.m3u8
 #EXTINF:0,Raj Musix Telugu
 #EXTVLCOPT:network-caching=1000
 https://cdn.pishow.tv/ott/live/1213/master.m3u8
@@ -190,16 +150,16 @@ https://cc-3448kp65yhc5w.akamaized.net/WWBI/Amagi/ETV_News_IN/playlist.m3u8
 https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9telcmjhcs/liveabr/pub-iotv9telcmjhcs/live_720p/chunks.m3u8
 #EXTINF:0,N TV
 #EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/NTVTelugu/index.m3u8
+https://cdn.pishow.tv/ott/live/383/master.m3u8
 #EXTINF:0,V6 News 
 #EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/V6News/tracks-v1a1/mono.m3u8
+http://cache.internode.co.in:6081/V6News/index.m3u8
 #EXTINF:0,ABN Andhra Jyoti
 #EXTVLCOPT:network-caching=1000
 https://vglivessai.akamaized.net/ptnr-lg/title-ABN_Andhrajyothi_LGIndia/us/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/7f33b29c-cfd9-43bb-9f8d-e3f4aa3e82ad/15316a66bacf39f92c95815f3ffc1a52/1.m3u8?ads.network_name=lg&ads.partner=lg
 #EXTINF:0,10 TV
 #EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/10TV/index.m3u8
+http://cache.internode.co.in:6081/10TV/index.m3u8
 #EXTINF:0,TV5 News
 #EXTVLCOPT:network-caching=1000
 https://yuppmedtaorire.akamaized.net/v1/manifest/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/tv5_nim_https/ec8000d3-a22b-47af-ba30-c15a740b6971/0.m3u8
@@ -220,22 +180,22 @@ https://d116gfrn8orazi.cloudfront.net/index.m3u8?akes=eyJ0eXAiOiJKV1QiLCJhbGciOi
 https://cdn.pishow.tv/ott/live/1059/master.m3u8
 #EXTINF:0,Mahaa News 
 #EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/MahaNews/index.m3u8
-#EXTINF:24,Raj News Telugu
+http://cache.internode.co.in:6081/MahaNews/index.m3u8
+#EXTINF:0,Raj News Telugu
 #EXTVLCOPT:network-caching=1000
 https://samitaorigin.tangotv.in/RAJNEWSTELUGU/SAMITAORIGIN/tracks-v1a1/mono.m3u8
 #EXTINF:0,Prime 9 News
 #EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/Prime9News/tracks-v1a1/mono.m3u8
+http://cache.internode.co.in:6081/Prime9News/index.m3u8
 #EXTINF:0,Swatantra TV
 #EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/SwatantraTV/index.m3u8
+http://cache.internode.co.in:6081/SwatantraTV/index.m3u8
 #EXTINF:0,iNews
 #EXTVLCOPT:network-caching=1000
 https://cdn.pishow.tv/ott/live/411/master.m3u8
 #EXTINF:0,CVR News 
 #EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/CVRNews/index.m3u8
+http://cache.internode.co.in:6081/CVRNews/index.m3u8
 #EXTINF:0,6TV
 #EXTVLCOPT:network-caching=1000
 https://yuppparoriglin.akamaized.net/181224/smil:6tv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
@@ -254,68 +214,12 @@ https://d2gvyg6lvauoko.cloudfront.net/230226/brknews/chunks.m3u8
 #EXTINF:0,9 Plus News
 #EXTVLCOPT:network-caching=1000
 https://stream.ottlive.co.in/9plusnews/index.m3u8
-#EXTINF:0,SV News Telugu
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/SVNEWS/tracks-v1a1/mono.m3u8
-#EXTINF:0,AVN TV Telugu
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/AVNTV/tracks-v1a1/mono.m3u8
-#EXTINF:0,NSR News
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/NSRNEWS/tracks-v1a1/mono.m3u8
-#EXTINF:0,Village cooking
-#EXTVLCOPT:network-caching=1000
-https://rpn3.bozztv.com/dvrfl07/ushba-t10/index.m3u8
 #EXTINF:0,Telugu movies 
 #EXTVLCOPT:network-caching=1000
 https://runthr.cdn.runn.tv/runntv/stream/suptel/playlist.m3u8
-#EXTINF:0,FM Radio #EXTVLCOPT:network-caching=1000
-http://air.pc.cdn.bitgravity.com/air/live/pbaudio039/playlist.m3u8
-#EXTINF:0,Prajavani TV
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/Prajavani/tracks-v1a1/mono.m3u8
-#EXTINF:0,A1TV Telugu
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/A1TV/tracks-v1a1/mono.m3u8
-#EXTINF:0,KTV News
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/KTVNews/tracks-v1a1/mono.m3u8
-#EXTINF:0,Siti 24 7 News
-#EXTVLCOPT:network-caching=1000
-https://www.schannels.in/SITI24X7_1/tracks-v1a1/mono.m3u8
-#EXTINF:0,Satya Infocus
-#EXTVLCOPT:network-caching=1000
-https://vstechs.in/PTP/ssp/tracks-v1a1/mono.m3u8
-#EXTINF:0,Veduka HD Channel
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/VedukaHD/tracks-v1a1/mono.m3u8
-#EXTINF:0,Zoy TV
-#EXTVLCOPT:network-caching=1000
-https://rtmp.streamwell.in/zoyhd.m3u8
-#EXTINF:33,VCN HD
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/vcn/tracks-v1a1/mono.m3u8
-#EXTINF:0,Public TV Folk Music
-#EXTVLCOPT:network-caching=1000
-https://publictvtelugu.co.in/publictvfolkmusic_2/tracks-v1a1/mono.m3u8
-#EXTINF:0,BJ TV
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/BJTV/tracks-v1a1/mono.m3u8
-#EXTINF:0,Vinodam
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/VinodamHD/tracks-v1a1/mono.m3u8
-#EXTINF:0,BCT Music
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/BCTMusic/tracks-v1a1/mono.m3u8
 #EXTINF:0,VV Music
 #EXTVLCOPT:network-caching=1000
 https://allchannels.in/live/vvmusic_100/tracks-v1a1/mono.m3u8
-#EXTINF:0,K Music
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/Ds9music/tracks-v1a1/mono.m3u8
-#EXTINF:0,MTV Local
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/MTV/tracks-v1a1/mono.m3u8
 #EXTINF:0,Sama music
 #EXTVLCOPT:network-caching=1000
 http://cloud.streamplay.in:1935/samatv/samatv/playlist.m3u8
@@ -325,15 +229,6 @@ https://streaming.livebox.co.in/vedhikahls/live.m3u8
 #EXTINF:0,TV6 AP & TS
 #EXTVLCOPT:network-caching=1000
 https://mars.streambridge.link:8052/telugu/tv6/index.m3u8
-#EXTINF:0,BCN Channel
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/BCN/tracks-v1a1/mono.m3u8
-#EXTINF:0,RK TV
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/RKTV/tracks-v1a1/mono.m3u8
-#EXTINF:0,Reshya TV
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/ReshyaTV/tracks-v1a1/mono.m3u8
 #EXTINF:0,Vanitha TV
 #EXTVLCOPT:network-caching=1000
 https://mumt01.tangotv.in/O5aw8Zn3VANITHA/index.m3u8
@@ -349,9 +244,6 @@ https://login.bheem.tv/bpk-tv/22301/output/index.mpd
 #EXTINF:0,Bcn TV
 #EXTVLCOPT:network-caching=1000
 https://login.bheem.tv/bpk-tv/22302/output/index.mpd
-#EXTINF:0,AN TV
-#EXTVLCOPT:network-caching=1000
-https://mars.streambridge.link:8052/telugu/antv/index.m3u8
 #EXTINF:0,Bheem Tv
 #EXTVLCOPT:network-caching=1000
 https://login.bheem.tv/bpk-tv/22094/output/index.mpd
@@ -361,7 +253,7 @@ https://login.bheem.tv/bpk-tv/22362/output/index.mpd
 #EXTINF:0,Sony Telugu
 #EXTVLCOPT:network-caching=1000
 https://demo.unified-streaming.com/k8s/live/stable/live.isml/.m3u8
-#EXTINF:0,ETV Telugu HD
+#EXTINF:0,ETV HD
 #EXTVLCOPT:network-caching=1000
 https://d10e3zmc81rrji.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_HD_H264-4_cloud_in/index.m3u8
 #EXTINF:0,ETV Plus HD
@@ -391,77 +283,85 @@ http://cdn.pishow.tv/live/1546/master.m3u8
 #EXTVLCOPT:network-caching=1000
 https://bhoomtv.keralive.workers.dev/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/maatvhd_live_https/index.m3u8
 #EXTINF:0,Star Maa Movies HD 
+#EXTVLCOPT:http-referrer=https://bhoomtv.org/live/tollywood-plus/
 #EXTVLCOPT:network-caching=1000
-https://da86m1sqpm3o0.cloudfront.net/28072023/smil:maamovies.smil/chunklist_b2628000.m3u8
+https://bhoomtv.keralive.workers.dev/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/maamovies_live_https/index.m3u8
 #EXTINF:0,Kushi TV
 #EXTVLCOPT:network-caching=1000
 https://livestream.sunnxt.com/4a736d41608849758a0aed36949ded30/KushiTVB_IN_index.mpd
 #EXTINF:0,Cartoon Network HD+
 #EXTVLCOPT:network-caching=1000
-https://login.bheem.tv/bpk-tv/22096/output/index.mpd?
+https://login.bheem.tv/bpk-tv/22096/output/index.mpd
 #EXTINF:0,Cartoon Network
 #EXTVLCOPT:network-caching=1000
-https://login.bheem.tv/bpk-tv/22602/output/index.mpd?
+https://login.bheem.tv/bpk-tv/22602/output/index.mpd
 #EXTINF:0,Pogo
 #EXTVLCOPT:network-caching=1000
-https://login.bheem.tv/bpk-tv/22603/output/index.mpd?
-#EXTINF:0,Discovery Kids Telugu
+https://wbd.skandha.tv/pogo/pogo.isml/.mpd
+#EXTINF:0,Discovery Kids
 #EXTVLCOPT:network-caching=1000
-https://login.bheem.tv/bpk-tv/22646/output/index.mpd?
-#EXTINF:0, Nick Telugu
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; Build/SP1A.210812.016)
-#EXTVLCOPT:network-caching=1000
-https://alex4528.site/jtv/manifest.mpd?id=543
-#EXTINF:0, Sonic Telugu
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; Build/SP1A.210812.016)
-#EXTVLCOPT:network-caching=1000
-https://alex4528.site/jtv/manifest.mpd?id=1242
+https://wbd.skandha.tv/Kids/Kids.isml/.mpd
 #EXTINF:0,ETV Bal Bharat HD
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; Build/SP1A.210812.016)
 #EXTVLCOPT:network-caching=1000
 http://cdn.pishow.tv/live/204/master.m3u8
-#EXTINF:0,Sony Yay Telugu
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; Build/SP1A.210812.016)
-#EXTVLCOPT:network-caching=1000
-https://alex4528.site/jtv/manifest.mpd?id=874
-#EXTINF:0,Disney Channel HD
-#EXTVLCOPT:network-caching=1000
-https://2025.telegram-akshaybk29.workers.dev/channel?id=7
-#EXTINF:0,Hungama
-#EXTVLCOPT:network-caching=1000
-https://2025.telegram-akshaybk29.workers.dev/channel?id=1
-#EXTINF:0,Super Hungama
-#EXTVLCOPT:network-caching=1000
-https://2025.telegram-akshaybk29.workers.dev/channel?id=3
-#EXTINF:0,WOW Kids Telugu
-#EXTVLCOPT:network-caching=1000
-https://yuppparoriglin.akamaized.net/181224/smil:wowkidztelgu.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:0,EPIC Kids Telugu 
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; Build/SP1A.210812.016)
 #EXTVLCOPT:network-caching=1000
 http://cdn.pishow.tv/live/309/master.m3u8
-#EXTINF:0, Animal Planet Telugu
+#EXTINF:0,Nick
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; Build/SP1A.210812.016)
 #EXTVLCOPT:network-caching=1000
-https://alex4528.site/jtv/manifest.mpd?id=3183
+http://cdn.pishow.tv/live/306/master.m3u8
+#EXTINF:0,Sonic
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; Build/SP1A.210812.016)
+#EXTVLCOPT:network-caching=1000
+http://cdn.pishow.tv/live/307/master.m3u8
+#EXTINF:0,Sony Yay
+#EXTVLCOPT:network-caching=1000
+http://vpnmytv2nw.com:80/live/557WXWL/TLBSHJ5/510464.ts
+#EXTINF:0,Nick HD+
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; Build/SP1A.210812.016)
+#EXTVLCOPT:network-caching=1000
+http://cdn.pishow.tv/live/342/master.m3u8
+#EXTINF:0,Disney Channel 
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; Build/SP1A.210812.016)
+#EXTVLCOPT:network-caching=1000
+http://cdn.pishow.tv/live/1089/master.m3u8
+#EXTINF:0,Hungama
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; Build/SP1A.210812.016)
+#EXTVLCOPT:network-caching=1000
+http://cdn.pishow.tv/live/1095/master.m3u8
+#EXTINF:0,Disney Channel HD
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; Build/SP1A.210812.016)
+#EXTVLCOPT:network-caching=1000
+http://cdn.pishow.tv/live/1622/master.m3u8
+#EXTINF:0,Super Hungama
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; Build/SP1A.210812.016)
+#EXTVLCOPT:network-caching=1000
+http://cdn.pishow.tv/live/1091/master.m3u8
+#EXTINF:0,Disney Jr.
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; Build/SP1A.210812.016)
+#EXTVLCOPT:network-caching=1000
+http://cdn.pishow.tv/live/1097/master.m3u8
+#EXTINF:0,National Geographic Channel HD
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; Build/SP1A.210812.016)
+#EXTVLCOPT:network-caching=1000
+http://cdn.pishow.tv/live/1185/master.m3u8
 #EXTINF:0,Animal Planet HD
 #EXTVLCOPT:network-caching=1000
 https://wbd.skandha.tv/APL_HD_World_India/APL_HD_World_India.isml/.mpd
-#EXTINF:0, Discovery Telugu
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; Build/SP1A.210812.016)
-#EXTVLCOPT:network-caching=1000
-https://alex4528.site/jtv/manifest.mpd?id=576
 #EXTINF:0,Discovery HD
 #EXTVLCOPT:network-caching=1000
 https://wbd.skandha.tv/DSC_HD_India/DSC_HD_India.isml/.mpd
-#EXTINF:0, History TV18 HD Telugu
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0
+#EXTINF:0,History  TV 18 HD
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; Build/SP1A.210812.016)
 #EXTVLCOPT:network-caching=1000
-https://alex4528.site/jtv/manifest.mpd?id=577
-#EXTINF:0,Sony BBC Earth HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0
+http://cdn.pishow.tv/live/340/master.m3u8
+#EXTINF:0,Nat Geo Wild
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; Build/SP1A.210812.016)
 #EXTVLCOPT:network-caching=1000
-https://alex4528.site/jtv/manifest.mpd?id=854
+http://cdn.pishow.tv/live/1616/master.m3u8
 #EXTINF:0,Star Sports 1 Telugu
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; Build/SP1A.210812.016)
 #EXTVLCOPT:network-caching=1000
@@ -470,39 +370,40 @@ http://cdn.pishow.tv/live/1063/master.m3u8
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; Build/SP1A.210812.016)
 #EXTVLCOPT:network-caching=1000
 http://cdn.pishow.tv/live/1329/master.m3u8
-#EXTINF:0,Star Sports 2 HD Telugu 
+#EXTINF:0,Star Sports 1 Telugu HD
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; Build/SP1A.210812.016)
 #EXTVLCOPT:network-caching=1000
-https://real-vk.proxy.nellaiiptv.com/SDMEDIA/index.m3u8
-#EXTINF:0,Sony Sports Ten 1
+http://cdn.pishow.tv/live/1393/master.m3u8
+#EXTINF:0,Star Sports 2 Telugu HD
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; Build/SP1A.210812.016)
 #EXTVLCOPT:network-caching=1000
-https://sliv.tgaadi.workers.dev/ten1sd.m3u8
-#EXTINF:0,Sony Sports Ten 2
-#EXTVLCOPT:network-caching=1000
-https://sliv.tgaadi.workers.dev/ten2sd.m3u8
-#EXTINF:0,Sony Sports Ten 3
-#EXTVLCOPT:network-caching=1000
-https://sliv.tgaadi.workers.dev/ten3sd.m3u8
+http://cdn.pishow.tv/live/1307/master.m3u8
 #EXTINF:0,Sony Sports Ten 4 Telugu 
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; Build/SP1A.210812.016)
 #EXTVLCOPT:network-caching=1000
 http://cdn.pishow.tv/live/376/master.m3u8
-#EXTINF:0,Sony Sports Ten 5
+#EXTINF:0,Star 4K
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; Build/SP1A.210812.016)
 #EXTVLCOPT:network-caching=1000
-https://sliv.tgaadi.workers.dev/sonysixsd.m3u8
-#EXTINF:0,Naaptol Telugu
+http://cdn.pishow.tv/live/473/master.m3u8
+#EXTINF:0,Cricbuzz 
 #EXTVLCOPT:network-caching=1000
-http://103.17.193.159:5001/live/3176.m3u8
-#EXTINF:0,RMK TV
+http://mag.diamondtv.one:80/live/unur/rtdVDBNG2z/302020.m3u8
+#EXTINF:0,Eurosports 
 #EXTVLCOPT:network-caching=1000
-https://account23.livebox.co.in/RMKTVhls/live.m3u8
+https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
+#EXTINF:0,FANCODE 1
+#EXTVLCOPT:network-caching=1000
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
+#EXTINF:0,FANCODE 2
+#EXTVLCOPT:network-caching=1000
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
 #EXTINF:0,BCN News
 #EXTVLCOPT:network-caching=1000
 https://login.bheem.tv/bpk-tv/22327/output/index.mpd
 #EXTINF:0,SS TV
 #EXTVLCOPT:network-caching=1000
 https://live.kpsnetwork.in/sstv/sstv/chunklist_w1502310745.m3u8
-#EXTINF:0,#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/MastiMusic/index.m3u8
 #EXTINF:0,KNR Channel
 #EXTVLCOPT:network-caching=1000
 https://live.mythrimediaindia.com/knrchannel/knrchannel/chunklist_w1931897985.m3u8
@@ -511,19 +412,16 @@ https://live.mythrimediaindia.com/knrchannel/knrchannel/chunklist_w1931897985.m3
 https://live.kpsnetwork.in/kps/kps/index.m3u8
 #EXTINF:0,Anjali TV
 #EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/AnjaliTV/index.m3u8
+https://venus.streambridge.link:8047/telugu/anjalitv/index.m3u8
 #EXTINF:0,TV 7 Telu
 #EXTVLCOPT:network-caching=1000
 https://server.streamwell.in/7hills.m3u8
 #EXTINF:0,Gee TV
 #EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/GeeTV/tracks-v1a1/mono.m3u8
+http://cache.internode.co.in:6081/GeeTV/index.m3u8
 #EXTINF:0,SS TV
 #EXTVLCOPT:network-caching=1000
 https://5dd3981940faa.streamlock.net/snewsnpt/snewsnpt/chunklist_w2108414633.m3u8
-#EXTINF:0,Gee TV Music
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/GeeMusic/tracks-v1a1/mono.m3u8
 #EXTINF:0,Samskruthi
 #EXTVLCOPT:network-caching=1000
 http://cloud.streamplay.in:1935/telanganasamskruthi/telanganasamskruthi/playlist.m3u8
@@ -542,92 +440,65 @@ https://vvsolutions.in/ysrtv/ysrtv.m3u8
 #EXTINF:0,JEE TV
 #EXTVLCOPT:network-caching=1000
 https://vvsolutions.in/aplocaltv/aplocaltv.m3u8
-#EXTINF:0,Cinemalu
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/SSLCCinemalu/index.m3u8
-#EXTINF:0,News TV  Telugu 
-#EXTVLCOPT:network-caching=1000
-http://newtvtelugu.phoenixcreations.online/newtvtelugu/newtvtelugu/tracks-v1a1/index.m3u8
 #EXTINF:0,Praja Tv
 #EXTVLCOPT:network-caching=1000
 http://prajatv.mythrimediaindia.com:1935/prajatv/prajatv/index.m3u8
-#EXTINF:0,Music
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/SSLCMusic/tracks-v1a1/mono.m3u8
-#EXTINF:0,KRS TV
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/ds9e/index.m3u8
-#EXTINF:0,TS9 News Telugu
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/TS9/index.m3u8
-#EXTINF:0,Media 10 Telugu
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/Media10News/index.m3u8
-#EXTINF:0,KTV New Movies
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/KTVNEWMOVIES/index.m3u8
-#EXTINF:0,TG5 News Telugu
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/TG5/index.m3u8
-#EXTINF:0,KTV Bollywood
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/KTVBOLLYWOOD/index.m3u8
-#EXTINF:0,KTV Hollywood
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/KTVHOLLYWOOD/index.m3u8
-#EXTINF:0,KTV Old Movies
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/KTVOLDMOVIES/index.m3u8
-#EXTINF:0,RK Gold
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/RkGold/index.m3u8
-#EXTINF:0,Public TV News
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/PublicTV/index.m3u8
-#EXTINF:0,Rapid media
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/RapidMedia/index.m3u8
-#EXTINF:0,My TV 
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/MyTV/index.m3u8
 #EXTINF:0,JKC  HD
 #EXTVLCOPT:network-caching=1000
 https://amigofx.com:1936/jkccity/jkccity/index.m3u8
-#EXTINF:0,SD TV
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/SDTV/index.m3u8
-#EXTINF:0,News 9 Telugu
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/News9/index.m3u8
-#EXTINF:0,E69 News
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/E69News/index.m3u8
-#EXTINF:0,Time 2 Time News
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/Time2Time/index.m3u8
-#EXTINF:0,PS News
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/PSNEWS/index.m3u8
-#EXTINF:0,Local TV
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/LocalTVNews/index.m3u8
-#EXTINF:0,Deccan Today Telugu
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/DeccanToday/index.m3u8
-#EXTINF:0,SR TV
-#EXTVLCOPT:network-caching=1000
-https://sanawebservice.co.in/srtv/video.m3u8
 #EXTINF:0,GNT HD News
 #EXTVLCOPT:network-caching=1000
 https://amigofx.com:1936/srkent/srkent/playlist.m3u8
-#EXTINF:0,Ayyappa TV
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/Manavooru/index.m3u8
 #EXTINF:0,SITI Telangana
 #EXTVLCOPT:network-caching=1000
 http://cloud.streamplay.in:1935/ccc/ccc/playlist.m3u8
 #EXTINF:0,Studio #EXTVLCOPT:network-caching=1000
 http://cloud.streamplay.in:1935/studio18/studio18/playlist.m3u8
+#EXTINF:0,BBR TV 
+#EXTVLCOPT:network-caching=1000
+http://bbrtv.phoenixcreations.online/bbrtv/bbrtv/playlist.m3u8
+#EXTINF:0,A1 TV  Telugu News
+#EXTVLCOPT:network-caching=1000
+http://183.82.119.7:1935/a1tv/a1tv/playlist.m3u8
+#EXTINF:0,C News 
+#EXTVLCOPT:network-caching=1000
+http://cnews.phoenixcreations.online/cnews/cnews/tracks-v1a1/index.m3u8
+#EXTINF:0,City news Telugu 
+#EXTVLCOPT:network-caching=1000
+http://citynews.mythrimediaindia.com:1935/citynews/citynews/index.m3u8
+#EXTINF:0,RK TV HD
+#EXTVLCOPT:network-caching=1000
+https://vvsolutions.in/rktv_347/rktv_347.m3u8
+#EXTINF:0,DS9 News
+#EXTVLCOPT:network-caching=1000
+http://cache.internode.co.in:6081/DS9/index.m3u8
+#EXTINF:0,SV News Telangana
+#EXTVLCOPT:network-caching=1000
+https://amigofx.com:1936/harikastar/harikastar/playlist.m3u8
+#EXTINF:0,News 9 Today Telugu 
+#EXTVLCOPT:network-caching=1000
+http://live.streamplay.in:1935/news9/news9/playlist.m3u8
+#EXTINF:0,PCN HD
+#EXTVLCOPT:network-caching=1000
+https://amigofx.com:1936/pcnhd/pcnhd/playlist.m3u8
+#EXTINF:0,Tirumala HD Channel 
+#EXTVLCOPT:network-caching=1000
+http://cache.internode.co.in:6081/TirumalaHD/index.m3u8
+#EXTINF:0,Rapid Media
+#EXTVLCOPT:network-caching=1000
+http://cache.internode.co.in:6081/RapidMedia/index.m3u8
+#EXTINF:0,AB News
+#EXTVLCOPT:network-caching=1000
+http://cache.internode.co.in:6081/ABNews/index.m3u8
+#EXTINF:0,The Way TV
+#EXTVLCOPT:network-caching=1000
+http://198.144.149.206:8080/NOTV/THEWAYTV/index.m3u8?token=GTR
+#EXTINF:0,M TV Local
+#EXTVLCOPT:network-caching=1000
+http://cache.internode.co.in:6081/MTV/index.m3u8
+#EXTINF:0,Bhavya TV
+#EXTVLCOPT:network-caching=1000
+http://encode.streamplay.in:1935/bhavyatv/bhavyatv/playlist.m3u8
 #EXTINF:0,GTPL
 #EXTVLCOPT:network-caching=1000
 http://cloud.streamplay.in:1935/gtpl/gtpl/playlist.m3u8
@@ -637,9 +508,6 @@ http://cloud.streamplay.in:1935/samacomedy/samacomedy/playlist.m3u8
 #EXTINF:0,K6
 #EXTVLCOPT:network-caching=1000
 http://cloud.streamplay.in:1935/roshni/roshni/playlist.m3u8
-#EXTINF:0,ANN TV
-#EXTVLCOPT:network-caching=1000
-http://cloud.streamplay.in:1935/ammanews/ammanews/playlist.m3u8
 #EXTINF:0,TR9 News
 #EXTVLCOPT:network-caching=1000
 http://103.161.31.77:1935/tr9tv/myStream/playlist.m3u8
@@ -657,33 +525,12 @@ https://cloud.kcncable.in/hls/kcnmusic/index.m3u8
 #EXTINF:0,Prathyaksha  Local
 #EXTVLCOPT:network-caching=1000
 https://cloud.kcncable.in/hls/kcnprathyaksha/index.m3u8
-#EXTINF:0,19 TV News Telugu 
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/19TVNews/index.m3u8
-#EXTINF:0,3S News Telugu 
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/3SNEWS/index.m3u8
-#EXTINF:0,Bahujana News TV
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/BahujanaTV/index.m3u8
-#EXTINF:0,SV6 News
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/SV6/index.m3u8
-#EXTINF:0, RK Bhakti TV
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/RKBhakthiTV/index.m3u8
-#EXTINF:0,NS TV
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/NSTV/index.m3u8
 #EXTINF:0,DBR News
 #EXTVLCOPT:network-caching=1000
 http://telugusolutions.in:8088/dbr12/dbr12.m3u8
 #EXTINF:0,P News
 #EXTVLCOPT:network-caching=1000
 http://pnews.phoenixcreations.online/pnews/pnews/tracks-v1a1/index.m3u8
-#EXTINF:0,SRK HD  CITY CHANNEL
-#EXTVLCOPT:network-caching=1000
-https://server.streamwell.in/hls/srkcity.m3u8
 #EXTINF:0,V5 News 
 #EXTVLCOPT:network-caching=1000
 http://cloud.streamplay.in:1935/v5news/v5news/playlist.m3u8
@@ -693,78 +540,84 @@ http://viharitv.phoenixcreations.online:1935/viharitv/viharitv/chunklist_w714070
 #EXTINF:0,108 TV
 #EXTVLCOPT:network-caching=1000
 http://live.streamplay.in:1935/108tv/108tv/playlist.m3u8
-#EXTINF:0,Shreyas tv
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/ShreyasTV/index.m3u8
-#EXTINF:0,J News
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/JNews/index.m3u8
-#EXTINF:0,Kathalu
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/SSLCKathalu/index.m3u8
 #EXTINF:0,Mee TV News
 #EXTVLCOPT:network-caching=1000
 https://sharsolution.in/hls/meetv/meetv.m3u8
-#EXTINF:0,Jai Telangana TV 
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/JaiTelangana/index.m3u8
-#EXTINF:0,Tirumala HD
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/TirumalaHD/index.m3u8
-#EXTINF:0,INB Telugu 
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/INBtelugu/index.m3u8
-#EXTINF:0,GS
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/GSGrameena/index.m3u8
-#EXTINF:0,TG 24 TV 
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/TG24TV/index.m3u8
-#EXTINF:0,PCN HD
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/PCNHD/index.m3u8
-#EXTINF:0,S9 Channel 
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/S9News/index.m3u8
-#EXTINF:0,S90 News
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/S90News/index.m3u8
-#EXTINF:0,Bathukamma Multiplex 
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/ShakthiTV/index.m3u8
-#EXTINF:0,News AddA
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/NewsAdda/index.m3u8
 #EXTINF:0,Youp TV Veda
 #EXTVLCOPT:network-caching=1000
 https://yuppnimresmum.akamaized.net/28072023/smil:yupptvveda1.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:0,Sree News
 #EXTVLCOPT:network-caching=1000
 https://vvsolutions.in/sreenews/sreenews.m3u8
-#EXTINF:0,Siti Cable Movies
+#EXTINF:0,S9 Channel 
 #EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/DS9Kathalu/tracks-v1a1/mono.m3u8
-#EXTINF:0,AKSHARA  NEWS
+https://sharsolution.in/hls/s9tv/s9tv.m3u8
+#EXTINF:0,K Times TV
 #EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/AksharaNews/index.m3u8
-#EXTINF:0,A Sports HD
+https://vvsolutions.in/ktimes/ktimes.m3u8
+#EXTINF:0,Bathukamma  Multiplex 70 MM
 #EXTVLCOPT:network-caching=1000
-https://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/index.m3u8
-#EXTINF:0,q_85 - w_250/dhome/posters/eabe701c-d2e5-4c98-bd0c-6f06e8537103.jpg" group-title="Telugu TV",Action Sports 1
+http://cache.internode.co.in:6081/ShakthiTV/index.m3u8
+#EXTINF:0,Bathukamma Jana Padalu
 #EXTVLCOPT:network-caching=1000
-https://ottlive.dishhome.com.np/protected/vVnVkZ4Bnu3lGwDQJxH-/dash/manifest.mpd
-#EXTINF:0,q_85 - w_250/dhome/posters/3db6653d-d30e-465c-8ba5-ac5a5cb84b51.jpg" group-title="Telugu TV",Action Sports 2
+http://cache.internode.co.in:6081/MastiMusic/index.m3u8
+#EXTINF:0,KRS TV 
 #EXTVLCOPT:network-caching=1000
-https://ottlive.dishhome.com.np/protected/BlnekZ4Bnu3lGwDQwBL2/dash/manifest.mpd
-#EXTINF:0,Ten sports  HD
+http://cache.internode.co.in:6081/ds9e/index.m3u8
+#EXTINF:0,ABM Movies
 #EXTVLCOPT:network-caching=1000
-https://live.msnetworks.net/ten-sports/master.m3u8
-#EXTINF:0,F1 TV 
+http://streamcp.logosys.cloud:1935/bcnchannel/bcnchannel/chunklist_w1043016966.m3u8
+#EXTINF:0,Chittoor TV HD
 #EXTVLCOPT:network-caching=1000
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/duqbirmk0d/out/v1/40f53c7cbc95498db3afd081c377d776/cenc.mpd
-#EXTINF:0,FANCODE 1
+https://server.streamwell.in/hls/chittoortvhd.m3u8
+#EXTINF:0,Vinodam HD
 #EXTVLCOPT:network-caching=1000
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
-#EXTINF:0,Willow Sports
+http://cache.internode.co.in:6081/VinodamHD/index.m3u8
+#EXTINF:0,Sashya TV
 #EXTVLCOPT:network-caching=1000
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd
+http://sashyatv.phoenixcreations.online/sashyatv/sashyatv/playlist.m3u8
+#EXTINF:0,Public TV Folk Music
+#EXTVLCOPT:network-caching=1000
+https://publictvtelugu.co.in/publictvfolkmusic_2/video.m3u8
+#EXTINF:0,News 9 TV
+#EXTVLCOPT:network-caching=1000
+http://live.news9tvtelugu.com:8080/hls/news9tv.m3u8
+#EXTINF:0,Public TV News HD
+#EXTVLCOPT:network-caching=1000
+https://publictvtelugu.co.in/publictv_1/video.m3u8
+#EXTINF:0,Vedha Sri
+#EXTVLCOPT:network-caching=1000
+https://vstechs.in/PTP/vedha/index.m3u8
+#EXTINF:0,NS TV
+#EXTVLCOPT:network-caching=1000
+https://nstv.co.in/nstv/index.m3u8
+#EXTINF:0,Mana Pithapuram Local TV
+#EXTVLCOPT:network-caching=1000
+https://vstechs.in/PTP/manaptp/index.m3u8
+#EXTINF:0,E6 TV Telangana & Andhra Pradesh
+#EXTVLCOPT:network-caching=1000
+https://amigofx.com:1936/e6tv/e6tv/playlist.m3u8
+#EXTINF:0,BCT Music
+#EXTVLCOPT:network-caching=1000
+http://cache.internode.co.in:6081/BCTMusic/index.m3u8
+#EXTINF:0,New TV Telugu 
+#EXTVLCOPT:network-caching=1000
+http://newtvtelugu.phoenixcreations.online/newtvtelugu/newtvtelugu/tracks-v1a1/index.m3u8
+#EXTINF:0,Local HD TV
+#EXTVLCOPT:network-caching=1000
+http://cache.internode.co.in:6081/LocalTVNews/index.m3u8
+#EXTINF:0,Star Movies HD 
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; Build/SP1A.210812.016)
+#EXTVLCOPT:network-caching=1000
+http://cdn.pishow.tv/live/1209/master.m3u8
+#EXTINF:0,Star Movies Select HD
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; Build/SP1A.210812.016)
+#EXTVLCOPT:network-caching=1000
+http://cdn.pishow.tv/live/1173/master.m3u8
+#EXTINF:0,Sony Plx HD
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; Build/SP1A.210812.016)
+#EXTVLCOPT:network-caching=1000
+http://cdn.pishow.tv/live/341/master.m3u8
+#EXTINF:0,Sony Plx
+#EXTVLCOPT:network-caching=1000
+https://drk6xq0vhn.gpcdn.net/hls/sony_pix_t8pz2vb6gd4ry1m.m3u8
