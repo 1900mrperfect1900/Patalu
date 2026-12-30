@@ -1,0 +1,770 @@
+#EXTM3U
+#EXTINF:24,Bathukamma TV
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/BathukammaTV/tracks-v1a1/mono.m3u8
+#EXTINF:0,Sun Gemini TV
+#EXTVLCOPT:network-caching=1000
+https://livestream4.sunnxt.com/a1a61fa1811c4d20a5c2d5e14cdc0cd2/GeminiTVB_IN_index.mpd
+#EXTINF:0,ETV Telugu
+#EXTVLCOPT:network-caching=1000
+https://2025.telegram-akshaybk29.workers.dev/channel?id=55
+#EXTINF:0,Star Maa
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; Build/SP1A.210812.016)
+#EXTVLCOPT:network-caching=1000
+http://cdn.pishow.tv/live/937/master.m3u8
+#EXTINF:0,Zee Telugu
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; Build/SP1A.210812.016)
+#EXTVLCOPT:network-caching=1000
+http://cdn.pishow.tv/live/1564/master.m3u8
+#EXTINF:0,Sun Gemini Movies
+#EXTVLCOPT:network-caching=1000
+https://livestream.sunnxt.com/6a59979ff0044fd3b6e0cb85d6f44432/GeminiMoviesB_IN_index.mpd
+#EXTINF:0,ETV Plus
+#EXTVLCOPT:network-caching=1000
+https://yupplivegcpusa.yuppcdn.net/100823/smil:etvplus.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+#EXTINF:0,Sun Gemini Comedy
+#EXTVLCOPT:network-caching=1000
+https://livestream.sunnxt.com/167c40e9521b470b87b4cf921fd0e146/GeminiComedyB_IN_index.mpd
+#EXTINF:0,Sun Gemini Life
+#EXTVLCOPT:network-caching=1000
+https://livestream.sunnxt.com/a4b4f71a8b4344f3a280e906657a517a/GeminiLifeB_IN_index.mpd
+#EXTINF:0,Jogulamba TV
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/JogulambaTV/tracks-v1a1/mono.m3u8
+#EXTINF:0,ETV  Life
+#EXTVLCOPT:network-caching=1000
+https://d15mjojxgag4el.cloudfront.net/b149e4ea70324b9d9c1fbc11e09e6459/index_3.m3u8
+#EXTINF:0,DD Saptagiri 
+#EXTVLCOPT:network-caching=1000
+https://d2lk5u59tns74c.cloudfront.net/out/v1/26e915d6d12b4a06822c5e33c088ed56/index.m3u8
+#EXTINF:0,DD Yadagiri
+#EXTVLCOPT:network-caching=1000
+https://cdn.pishow.tv/ott/live/21/master.m3u8
+#EXTINF:0,DD Sports
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/DDSportsHD/index.m3u8
+#EXTINF:0,Sun Gemini Music
+#EXTVLCOPT:network-caching=1000
+https://livestream.sunnxt.com/52b94f70c6e64692b2497f5023b629cd/GeminiMusicB_IN_index.mpd
+#EXTINF:0,Star Maa Music
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; Build/SP1A.210812.016)
+#EXTVLCOPT:network-caching=1000
+http://cdn.pishow.tv/live/951/master.m3u8
+#EXTINF:0,Etv Music
+#EXTVLCOPT:network-caching=1000
+https://diy3vq1irs76a.cloudfront.net/78e9244a64104ef48987207cea0cf20b/index_4.m3u8
+#EXTINF:0,ETV Beats
+#EXTVLCOPT:network-caching=1000
+https://cc-szivnms4rlah6.akamaized.net/WWBI/Amagi/ETV_Music_IN/720p-cc/index.m3u8
+#EXTINF:0,ETV Comedy
+#EXTVLCOPT:network-caching=1000
+https://cc-wie8j8y69d2uy.akamaized.net/WWBI/Amagi/ETV_Comedy_IN/720p-cc/index.m3u8
+#EXTINF:0,ETV Josh
+#EXTVLCOPT:network-caching=1000
+https://cc-uyh1ow5zouoio.akamaized.net/WWBI/Amagi/ETV_Josh_IN/720p-cc/index.m3u8
+#EXTINF:0,KTV Comedy
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/KTVCOMEDY/tracks-v1a1/mono.m3u8
+#EXTINF:0,KTV Folk
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/KTVFOLK/tracks-v1a1/mono.m3u8
+#EXTINF:0,Devi Cable Channel
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/DeviCable/tracks-v1a1/mono.m3u8
+#EXTINF:0, Bathukamma Cinamalu 
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/FAndH/tracks-v1a1/mono.m3u8
+#EXTINF:0,D4 Channel
+#EXTVLCOPT:network-caching=1000
+https://sharsolution.in/d4.m3u8
+#EXTINF:0,SSLC Janapadalu
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/Janapadalu/tracks-v1a1/mono.m3u8
+#EXTINF:0,2 Telugu 
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/2Telugu/tracks-v1a1/mono.m3u8
+#EXTINF:0,Tolly TV
+#EXTVLCOPT:network-caching=1000
+https://sofast-lg.vgcdn.net/sofastplayout/2b9e9368-4803-4a2b-94c5-3c8c07e3a130_0_HLS/bitrate2.m3u8
+#EXTINF:0,Mango Mobile TV
+#EXTVLCOPT:network-caching=1000
+https://amg01911-mangotv-amg01911c1-xiaomi-in-1270.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg01911-mangomassmedia-mangotv-xiaomiin/cb423e1a7b7b6f8a9a9c3f6cd1f046aade0f628b5f30d43565a076e3089e5500d9e0a0dce855ef7844ee418a235534054d66ce12ce015e958726fd5a243e517e9b9db565d980027ee78b547535b27f194ffe1e6389670674d6f15559d06afb294757b95d6b5067dabb08b025519184178a7e7f8ab0d5356a74470a9d5c09e5a95caaaee10e4dba169b8e248e1a526fd5fb3cdbe165e5d48d0abc7cbc448077bd092446e13ab6f7d23af87d827e690a60159df1e405dcdd4abbce494056e09a6b1c75d583d9926f2f8f460c77f7f3c0be71fe2928e84fa54d38a1099443857fdf25fa49efc040a4bfb4d6460168f19f1b4c28a2ecac8fa07521ab3caaf7be932335d9d1117b4cc62289777c76c0bded1d96c61399ae6cd4e13e5368b2fc2ffcbcbc87fdbf844eee479b928ed757257b6d0f0c894aace01bfc2cd37dbac710617d4340bf955cc0c6f451326b4383c232f91c19b0d78ec3ef0634c4651139b93988bb649f32f7da1ac76b571001b0e03e4229fdd43b468df5/191/1920x1080_4300000/index.m3u8
+#EXTINF:0,Studio Yuv
+#EXTVLCOPT:network-caching=1000
+https://d2gvyg6lvauoko.cloudfront.net/230226/studioyuva/chunks.m3u8
+#EXTINF:0,ETV Cinema
+#EXTVLCOPT:network-caching=1000
+https://yupplivegcpusa.yuppcdn.net/100823/smil:etvcinema.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+#EXTINF:0,Star Maa Movies
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; Build/SP1A.210812.016)
+#EXTVLCOPT:network-caching=1000
+http://cdn.pishow.tv/live/947/master.m3u8
+#EXTINF:0,Zee Cinemalu
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
+#EXTVLCOPT:network-caching=1000
+http://cdn.pishow.tv/live/1545/master.m3u8
+#EXTINF:0,Star Maa Gold
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; Build/SP1A.210812.016)
+#EXTVLCOPT:network-caching=1000
+http://cdn.pishow.tv/live/949/master.m3u8
+#EXTINF:0,VV Movies
+#EXTVLCOPT:network-caching=1000
+https://allchannels.in/live/vvmovies_100/tracks-v1a1/mono.m3u8
+#EXTINF:0,TATA PLAY 
+#EXTVLCOPT:network-caching=1000
+https://m3u-iptv.github.io/iptv/streams/TataPlay.m3u8
+#EXTINF:0,Mahaa Max
+#EXTVLCOPT:network-caching=1000
+https://d1msejlow1t3l4.cloudfront.net/fta/mahaamax/chunks.m3u8
+#EXTINF:0,Studio One Plus
+#EXTVLCOPT:network-caching=1000
+https://samitaorigin.tangotv.in/STUDIOONEPLUS/SAMITAORIGIN/tracks-v1a1/mono.m3u8
+#EXTINF:0,Vissa TV
+#EXTVLCOPT:network-caching=1000
+https://mumt07.tangotv.in/zHjX9OFlVISSATV/tracks-v1a1/mono.m3u8
+#EXTINF:0,Devi Kathalu
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/DeviKathalu/tracks-v1a1/mono.m3u8
+#EXTINF:0,Mahaa Bhakti
+#EXTVLCOPT:network-caching=1000
+https://d1msejlow1t3l4.cloudfront.net/fta/mahaabhakti/chunks.m3u8
+#EXTINF:0,Sai TV Telugu
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/SaiTV/tracks-v1a1/mono.m3u8
+#EXTINF:0,Bhakthi TV
+#EXTVLCOPT:network-caching=1000
+https://cdn.pishow.tv/ott/live/397/master.m3u8
+#EXTINF:0,Hindu Dharmam
+#EXTVLCOPT:network-caching=1000
+https://mumt01.tangotv.in/O5aw8Zn3HINDUDHARMAM/index.m3u8
+#EXTINF:0,Calvary TV
+#EXTVLCOPT:network-caching=1000
+https://cdn.pishow.tv/ott/live/963/master.m3u8
+#EXTINF:0,CVR Health
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/CVRHealth/index.m3u8
+#EXTINF:0,CVR OM Spiritual
+#EXTVLCOPT:network-caching=1000
+https://yuppnimrestreammum.akamaized.net/181224/smil:cvrom1.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+#EXTINF:0,Aastha Telugu
+#EXTVLCOPT:network-caching=1000
+https://aasthaott.akamaized.net/110923/smil:aasthatelugu.smil/chunklist_b1928000.m3u8
+#EXTINF:0,KTV Bhakthi
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/KTVBHAKTHI/tracks-v1a1/mono.m3u8
+#EXTINF:0,Darshanam
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/darshanambhakthi/tracks-v1a1/mono.m3u8
+#EXTINF:0,SVBC
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/SVBC/tracks-v1a1/mono.m3u8
+#EXTINF:0,Divyavani TV 
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/Divyavani/index.m3u8
+#EXTINF:0,Nireekshana TV
+#EXTVLCOPT:network-caching=1000
+https://cdn.pishow.tv/ott/live/965/master.m3u8
+#EXTINF:0,PMC Telugu 
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/PMC/index.m3u8
+#EXTINF:0,Raj Musix Telugu
+#EXTVLCOPT:network-caching=1000
+https://cdn.pishow.tv/ott/live/1213/master.m3u8
+#EXTINF:0,Subhavaartha TV 
+#EXTVLCOPT:network-caching=1000
+https://2mk9qae4rwyb-hls-live.wmncdn.net/shubhavartha/live.stream/playlist.m3u8
+#EXTINF:0,Chhaya Chitram Telugu 
+#EXTVLCOPT:network-caching=1000
+https://samitaorigin.tangotv.in/CHHAYACHITRAMTELUGU/SAMITAORIGIN/index.m3u8
+#EXTINF:0,ETV Telangana
+#EXTVLCOPT:network-caching=1000
+https://dsfx2j049ew4p.cloudfront.net/v1/9c5e28cb0cfc44c4b533592a24e2e939/airtCITR1_4.m3u8
+#EXTINF:0,ETV Andhra Pradesh
+#EXTVLCOPT:network-caching=1000
+https://d1t0ftvgxmmgk0.cloudfront.net/cdbded927dea40ab8cda857b3d12db0e/etvBBJRQ_4.m3u8
+#EXTINF:0,ETV News
+#EXTVLCOPT:network-caching=1000
+https://cc-3448kp65yhc5w.akamaized.net/WWBI/Amagi/ETV_News_IN/playlist.m3u8
+#EXTINF:0,TV9 Telugu
+#EXTVLCOPT:network-caching=1000
+https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9telcmjhcs/liveabr/pub-iotv9telcmjhcs/live_720p/chunks.m3u8
+#EXTINF:0,N TV
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/NTVTelugu/index.m3u8
+#EXTINF:0,V6 News 
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/V6News/tracks-v1a1/mono.m3u8
+#EXTINF:0,ABN Andhra Jyoti
+#EXTVLCOPT:network-caching=1000
+https://vglivessai.akamaized.net/ptnr-lg/title-ABN_Andhrajyothi_LGIndia/us/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/7f33b29c-cfd9-43bb-9f8d-e3f4aa3e82ad/15316a66bacf39f92c95815f3ffc1a52/1.m3u8?ads.network_name=lg&ads.partner=lg
+#EXTINF:0,10 TV
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/10TV/index.m3u8
+#EXTINF:0,TV5 News
+#EXTVLCOPT:network-caching=1000
+https://yuppmedtaorire.akamaized.net/v1/manifest/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/tv5_nim_https/ec8000d3-a22b-47af-ba30-c15a740b6971/0.m3u8
+#EXTINF:0,T News 
+#EXTVLCOPT:network-caching=1000
+https://cdn.pishow.tv/ott/live/385/master.m3u8
+#EXTINF:0,Sakshi TV
+#EXTVLCOPT:network-caching=1000
+https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/sakshi_nim_https/240122/sakshi/playlist.m3u8
+#EXTINF:0,HMTV
+#EXTVLCOPT:network-caching=1000
+https://cdn.pishow.tv/ott/live/280/master.m3u8
+#EXTINF:0,Zee Telugu News 
+#EXTVLCOPT:network-caching=1000
+https://d116gfrn8orazi.cloudfront.net/index.m3u8?akes=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NjcxOTc5NzJ9.O4qmdMPbHwKrCg6hFXvD70vjSPWKQd0a7NrjmFdeMB8
+#EXTINF:0,BIG TV
+#EXTVLCOPT:network-caching=1000
+https://cdn.pishow.tv/ott/live/1059/master.m3u8
+#EXTINF:0,Mahaa News 
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/MahaNews/index.m3u8
+#EXTINF:24,Raj News Telugu
+#EXTVLCOPT:network-caching=1000
+https://samitaorigin.tangotv.in/RAJNEWSTELUGU/SAMITAORIGIN/tracks-v1a1/mono.m3u8
+#EXTINF:0,Prime 9 News
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/Prime9News/tracks-v1a1/mono.m3u8
+#EXTINF:0,Swatantra TV
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/SwatantraTV/index.m3u8
+#EXTINF:0,iNews
+#EXTVLCOPT:network-caching=1000
+https://cdn.pishow.tv/ott/live/411/master.m3u8
+#EXTINF:0,CVR News 
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/CVRNews/index.m3u8
+#EXTINF:0,6TV
+#EXTVLCOPT:network-caching=1000
+https://yuppparoriglin.akamaized.net/181224/smil:6tv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+#EXTINF:0,99 TV
+#EXTVLCOPT:network-caching=1000
+https://cdn.pishow.tv/ott/live/1211/master.m3u8
+#EXTINF:0,4Sides TV
+#EXTVLCOPT:network-caching=1000
+https://mars.streambridge.cloud/4sidestv/telugu/chunklist_w616245684.m3u8
+#EXTINF:0,Mojo TV
+#EXTVLCOPT:network-caching=1000
+https://mumt07.tangotv.in/zHjX9OFlMOJOTV/tracks-v1a1/mono.m3u8
+#EXTINF:0,BRK News
+#EXTVLCOPT:network-caching=1000
+https://d2gvyg6lvauoko.cloudfront.net/230226/brknews/chunks.m3u8
+#EXTINF:0,9 Plus News
+#EXTVLCOPT:network-caching=1000
+https://stream.ottlive.co.in/9plusnews/index.m3u8
+#EXTINF:0,SV News Telugu
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/SVNEWS/tracks-v1a1/mono.m3u8
+#EXTINF:0,AVN TV Telugu
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/AVNTV/tracks-v1a1/mono.m3u8
+#EXTINF:0,NSR News
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/NSRNEWS/tracks-v1a1/mono.m3u8
+#EXTINF:0,Village cooking
+#EXTVLCOPT:network-caching=1000
+https://rpn3.bozztv.com/dvrfl07/ushba-t10/index.m3u8
+#EXTINF:0,Telugu movies 
+#EXTVLCOPT:network-caching=1000
+https://runthr.cdn.runn.tv/runntv/stream/suptel/playlist.m3u8
+#EXTINF:0,FM Radio #EXTVLCOPT:network-caching=1000
+http://air.pc.cdn.bitgravity.com/air/live/pbaudio039/playlist.m3u8
+#EXTINF:0,Prajavani TV
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/Prajavani/tracks-v1a1/mono.m3u8
+#EXTINF:0,A1TV Telugu
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/A1TV/tracks-v1a1/mono.m3u8
+#EXTINF:0,KTV News
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/KTVNews/tracks-v1a1/mono.m3u8
+#EXTINF:0,Siti 24 7 News
+#EXTVLCOPT:network-caching=1000
+https://www.schannels.in/SITI24X7_1/tracks-v1a1/mono.m3u8
+#EXTINF:0,Satya Infocus
+#EXTVLCOPT:network-caching=1000
+https://vstechs.in/PTP/ssp/tracks-v1a1/mono.m3u8
+#EXTINF:0,Veduka HD Channel
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/VedukaHD/tracks-v1a1/mono.m3u8
+#EXTINF:0,Zoy TV
+#EXTVLCOPT:network-caching=1000
+https://rtmp.streamwell.in/zoyhd.m3u8
+#EXTINF:33,VCN HD
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/vcn/tracks-v1a1/mono.m3u8
+#EXTINF:0,Public TV Folk Music
+#EXTVLCOPT:network-caching=1000
+https://publictvtelugu.co.in/publictvfolkmusic_2/tracks-v1a1/mono.m3u8
+#EXTINF:0,BJ TV
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/BJTV/tracks-v1a1/mono.m3u8
+#EXTINF:0,Vinodam
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/VinodamHD/tracks-v1a1/mono.m3u8
+#EXTINF:0,BCT Music
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/BCTMusic/tracks-v1a1/mono.m3u8
+#EXTINF:0,VV Music
+#EXTVLCOPT:network-caching=1000
+https://allchannels.in/live/vvmusic_100/tracks-v1a1/mono.m3u8
+#EXTINF:0,K Music
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/Ds9music/tracks-v1a1/mono.m3u8
+#EXTINF:0,MTV Local
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/MTV/tracks-v1a1/mono.m3u8
+#EXTINF:0,Sama music
+#EXTVLCOPT:network-caching=1000
+http://cloud.streamplay.in:1935/samatv/samatv/playlist.m3u8
+#EXTINF:0,Zilla vani Tv
+#EXTVLCOPT:network-caching=1000
+https://streaming.livebox.co.in/vedhikahls/live.m3u8
+#EXTINF:0,TV6 AP & TS
+#EXTVLCOPT:network-caching=1000
+https://mars.streambridge.link:8052/telugu/tv6/index.m3u8
+#EXTINF:0,BCN Channel
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/BCN/tracks-v1a1/mono.m3u8
+#EXTINF:0,RK TV
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/RKTV/tracks-v1a1/mono.m3u8
+#EXTINF:0,Reshya TV
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/ReshyaTV/tracks-v1a1/mono.m3u8
+#EXTINF:0,Vanitha TV
+#EXTVLCOPT:network-caching=1000
+https://mumt01.tangotv.in/O5aw8Zn3VANITHA/index.m3u8
+#EXTINF:0,Mana TV
+#EXTVLCOPT:network-caching=1000
+https://manatv.akamaized.net/120723/smil:manatv2.smil/chunklist_b2628000.m3u8
+#EXTINF:0,Telugu One TV
+#EXTVLCOPT:network-caching=1000
+https://teluguone-yupptv.vgcdn.net/v1/019be9e3f04d1ea55784338b5c3e89/019be9e4474415fc60e93459e1e808/teluguone_2500k.m3u8
+#EXTINF:0,Bcn entertainment
+#EXTVLCOPT:network-caching=1000
+https://login.bheem.tv/bpk-tv/22301/output/index.mpd
+#EXTINF:0,Bcn TV
+#EXTVLCOPT:network-caching=1000
+https://login.bheem.tv/bpk-tv/22302/output/index.mpd
+#EXTINF:0,AN TV
+#EXTVLCOPT:network-caching=1000
+https://mars.streambridge.link:8052/telugu/antv/index.m3u8
+#EXTINF:0,Bheem Tv
+#EXTVLCOPT:network-caching=1000
+https://login.bheem.tv/bpk-tv/22094/output/index.mpd
+#EXTINF:0,Telemax Telugu
+#EXTVLCOPT:network-caching=1000
+https://login.bheem.tv/bpk-tv/22362/output/index.mpd
+#EXTINF:0,Sony Telugu
+#EXTVLCOPT:network-caching=1000
+https://demo.unified-streaming.com/k8s/live/stable/live.isml/.m3u8
+#EXTINF:0,ETV Telugu HD
+#EXTVLCOPT:network-caching=1000
+https://d10e3zmc81rrji.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_HD_H264-4_cloud_in/index.m3u8
+#EXTINF:0,ETV Plus HD
+#EXTVLCOPT:network-caching=1000
+https://d1uffhsps81sqa.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_PLUS_H264-5_cloud_in/index.m3u8
+#EXTINF:0,ETV Cinema HD
+#EXTVLCOPT:network-caching=1000
+https://d9cjzj20aa5ed.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_CINEMA_H264-5_cloud_in/index.m3u8
+#EXTINF:0,Sun Gemini HD
+#EXTVLCOPT:network-caching=1000
+https://livestream14.sunnxt.com/e778d9c98488494b9c9b38f9c48b63ec/GeminiTVHDB_IN_index.mpd
+#EXTINF:0,Sun Gemini Music HD
+#EXTVLCOPT:network-caching=1000
+https://livestream.sunnxt.com/6a6520e446604c6e9840e5bf3a3a7d95/GeminiMusicHDB_IN_index.mpd
+#EXTINF:0,Sun Gemini Movies HD
+#EXTVLCOPT:network-caching=1000
+https://geminimovieshd.akamaized.net/ec0d4961a002442295f91efc9d675c9d/GeminiMoviesHDB_IN_index.mpd
+#EXTINF:0,Zee Telugu HD
+#EXTVLCOPT:network-caching=1000
+https://da86m1sqpm3o0.cloudfront.net/230822/zeetelugu.smil/playlist.m3u8
+#EXTINF:0,Zee cinemalu HD
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; Build/SP1A.210812.016)
+#EXTVLCOPT:network-caching=1000
+http://cdn.pishow.tv/live/1546/master.m3u8
+#EXTINF:0,Star Maa HD
+#EXTVLCOPT:http-referrer=https://bhoomtv.org/channel/telugu-tv/
+#EXTVLCOPT:network-caching=1000
+https://bhoomtv.keralive.workers.dev/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/maatvhd_live_https/index.m3u8
+#EXTINF:0,Star Maa Movies HD 
+#EXTVLCOPT:network-caching=1000
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:maamovies.smil/chunklist_b2628000.m3u8
+#EXTINF:0,Kushi TV
+#EXTVLCOPT:network-caching=1000
+https://livestream.sunnxt.com/4a736d41608849758a0aed36949ded30/KushiTVB_IN_index.mpd
+#EXTINF:0,Cartoon Network HD+
+#EXTVLCOPT:network-caching=1000
+https://login.bheem.tv/bpk-tv/22096/output/index.mpd?
+#EXTINF:0,Cartoon Network
+#EXTVLCOPT:network-caching=1000
+https://login.bheem.tv/bpk-tv/22602/output/index.mpd?
+#EXTINF:0,Pogo
+#EXTVLCOPT:network-caching=1000
+https://login.bheem.tv/bpk-tv/22603/output/index.mpd?
+#EXTINF:0,Discovery Kids Telugu
+#EXTVLCOPT:network-caching=1000
+https://login.bheem.tv/bpk-tv/22646/output/index.mpd?
+#EXTINF:0, Nick Telugu
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; Build/SP1A.210812.016)
+#EXTVLCOPT:network-caching=1000
+https://alex4528.site/jtv/manifest.mpd?id=543
+#EXTINF:0, Sonic Telugu
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; Build/SP1A.210812.016)
+#EXTVLCOPT:network-caching=1000
+https://alex4528.site/jtv/manifest.mpd?id=1242
+#EXTINF:0,ETV Bal Bharat HD
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; Build/SP1A.210812.016)
+#EXTVLCOPT:network-caching=1000
+http://cdn.pishow.tv/live/204/master.m3u8
+#EXTINF:0,Sony Yay Telugu
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; Build/SP1A.210812.016)
+#EXTVLCOPT:network-caching=1000
+https://alex4528.site/jtv/manifest.mpd?id=874
+#EXTINF:0,Disney Channel HD
+#EXTVLCOPT:network-caching=1000
+https://2025.telegram-akshaybk29.workers.dev/channel?id=7
+#EXTINF:0,Hungama
+#EXTVLCOPT:network-caching=1000
+https://2025.telegram-akshaybk29.workers.dev/channel?id=1
+#EXTINF:0,Super Hungama
+#EXTVLCOPT:network-caching=1000
+https://2025.telegram-akshaybk29.workers.dev/channel?id=3
+#EXTINF:0,WOW Kids Telugu
+#EXTVLCOPT:network-caching=1000
+https://yuppparoriglin.akamaized.net/181224/smil:wowkidztelgu.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+#EXTINF:0,EPIC Kids Telugu 
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; Build/SP1A.210812.016)
+#EXTVLCOPT:network-caching=1000
+http://cdn.pishow.tv/live/309/master.m3u8
+#EXTINF:0, Animal Planet Telugu
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; Build/SP1A.210812.016)
+#EXTVLCOPT:network-caching=1000
+https://alex4528.site/jtv/manifest.mpd?id=3183
+#EXTINF:0,Animal Planet HD
+#EXTVLCOPT:network-caching=1000
+https://wbd.skandha.tv/APL_HD_World_India/APL_HD_World_India.isml/.mpd
+#EXTINF:0, Discovery Telugu
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; Build/SP1A.210812.016)
+#EXTVLCOPT:network-caching=1000
+https://alex4528.site/jtv/manifest.mpd?id=576
+#EXTINF:0,Discovery HD
+#EXTVLCOPT:network-caching=1000
+https://wbd.skandha.tv/DSC_HD_India/DSC_HD_India.isml/.mpd
+#EXTINF:0, History TV18 HD Telugu
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0
+#EXTVLCOPT:network-caching=1000
+https://alex4528.site/jtv/manifest.mpd?id=577
+#EXTINF:0,Sony BBC Earth HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0
+#EXTVLCOPT:network-caching=1000
+https://alex4528.site/jtv/manifest.mpd?id=854
+#EXTINF:0,Star Sports 1 Telugu
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; Build/SP1A.210812.016)
+#EXTVLCOPT:network-caching=1000
+http://cdn.pishow.tv/live/1063/master.m3u8
+#EXTINF:0,Star Sports 2 Telugu 
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; Build/SP1A.210812.016)
+#EXTVLCOPT:network-caching=1000
+http://cdn.pishow.tv/live/1329/master.m3u8
+#EXTINF:0,Star Sports 2 HD Telugu 
+#EXTVLCOPT:network-caching=1000
+https://real-vk.proxy.nellaiiptv.com/SDMEDIA/index.m3u8
+#EXTINF:0,Sony Sports Ten 1
+#EXTVLCOPT:network-caching=1000
+https://sliv.tgaadi.workers.dev/ten1sd.m3u8
+#EXTINF:0,Sony Sports Ten 2
+#EXTVLCOPT:network-caching=1000
+https://sliv.tgaadi.workers.dev/ten2sd.m3u8
+#EXTINF:0,Sony Sports Ten 3
+#EXTVLCOPT:network-caching=1000
+https://sliv.tgaadi.workers.dev/ten3sd.m3u8
+#EXTINF:0,Sony Sports Ten 4 Telugu 
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 12; Build/SP1A.210812.016)
+#EXTVLCOPT:network-caching=1000
+http://cdn.pishow.tv/live/376/master.m3u8
+#EXTINF:0,Sony Sports Ten 5
+#EXTVLCOPT:network-caching=1000
+https://sliv.tgaadi.workers.dev/sonysixsd.m3u8
+#EXTINF:0,Naaptol Telugu
+#EXTVLCOPT:network-caching=1000
+http://103.17.193.159:5001/live/3176.m3u8
+#EXTINF:0,RMK TV
+#EXTVLCOPT:network-caching=1000
+https://account23.livebox.co.in/RMKTVhls/live.m3u8
+#EXTINF:0,BCN News
+#EXTVLCOPT:network-caching=1000
+https://login.bheem.tv/bpk-tv/22327/output/index.mpd
+#EXTINF:0,SS TV
+#EXTVLCOPT:network-caching=1000
+https://live.kpsnetwork.in/sstv/sstv/chunklist_w1502310745.m3u8
+#EXTINF:0,#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/MastiMusic/index.m3u8
+#EXTINF:0,KNR Channel
+#EXTVLCOPT:network-caching=1000
+https://live.mythrimediaindia.com/knrchannel/knrchannel/chunklist_w1931897985.m3u8
+#EXTINF:0,KPS TV
+#EXTVLCOPT:network-caching=1000
+https://live.kpsnetwork.in/kps/kps/index.m3u8
+#EXTINF:0,Anjali TV
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/AnjaliTV/index.m3u8
+#EXTINF:0,TV 7 Telu
+#EXTVLCOPT:network-caching=1000
+https://server.streamwell.in/7hills.m3u8
+#EXTINF:0,Gee TV
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/GeeTV/tracks-v1a1/mono.m3u8
+#EXTINF:0,SS TV
+#EXTVLCOPT:network-caching=1000
+https://5dd3981940faa.streamlock.net/snewsnpt/snewsnpt/chunklist_w2108414633.m3u8
+#EXTINF:0,Gee TV Music
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/GeeMusic/tracks-v1a1/mono.m3u8
+#EXTINF:0,Samskruthi
+#EXTVLCOPT:network-caching=1000
+http://cloud.streamplay.in:1935/telanganasamskruthi/telanganasamskruthi/playlist.m3u8
+#EXTINF:0,Mana Telugu TV News
+#EXTVLCOPT:network-caching=1000
+http://decode.streamplay.in:1935/telugutv/telugutv/playlist.m3u8
+#EXTINF:0,NA Telangana TV 
+#EXTVLCOPT:network-caching=1000
+http://telanganatv.phoenixcreations.online:1935/telanganatv/telanganatv/playlist.m3u8
+#EXTINF:0,RV Digital TV
+#EXTVLCOPT:network-caching=1000
+https://srt.streamwell.in/rvdigital.m3u8
+#EXTINF:0,YSR TV
+#EXTVLCOPT:network-caching=1000
+https://vvsolutions.in/ysrtv/ysrtv.m3u8
+#EXTINF:0,JEE TV
+#EXTVLCOPT:network-caching=1000
+https://vvsolutions.in/aplocaltv/aplocaltv.m3u8
+#EXTINF:0,Cinemalu
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/SSLCCinemalu/index.m3u8
+#EXTINF:0,News TV  Telugu 
+#EXTVLCOPT:network-caching=1000
+http://newtvtelugu.phoenixcreations.online/newtvtelugu/newtvtelugu/tracks-v1a1/index.m3u8
+#EXTINF:0,Praja Tv
+#EXTVLCOPT:network-caching=1000
+http://prajatv.mythrimediaindia.com:1935/prajatv/prajatv/index.m3u8
+#EXTINF:0,Music
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/SSLCMusic/tracks-v1a1/mono.m3u8
+#EXTINF:0,KRS TV
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/ds9e/index.m3u8
+#EXTINF:0,TS9 News Telugu
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/TS9/index.m3u8
+#EXTINF:0,Media 10 Telugu
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/Media10News/index.m3u8
+#EXTINF:0,KTV New Movies
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/KTVNEWMOVIES/index.m3u8
+#EXTINF:0,TG5 News Telugu
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/TG5/index.m3u8
+#EXTINF:0,KTV Bollywood
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/KTVBOLLYWOOD/index.m3u8
+#EXTINF:0,KTV Hollywood
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/KTVHOLLYWOOD/index.m3u8
+#EXTINF:0,KTV Old Movies
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/KTVOLDMOVIES/index.m3u8
+#EXTINF:0,RK Gold
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/RkGold/index.m3u8
+#EXTINF:0,Public TV News
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/PublicTV/index.m3u8
+#EXTINF:0,Rapid media
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/RapidMedia/index.m3u8
+#EXTINF:0,My TV 
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/MyTV/index.m3u8
+#EXTINF:0,JKC  HD
+#EXTVLCOPT:network-caching=1000
+https://amigofx.com:1936/jkccity/jkccity/index.m3u8
+#EXTINF:0,SD TV
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/SDTV/index.m3u8
+#EXTINF:0,News 9 Telugu
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/News9/index.m3u8
+#EXTINF:0,E69 News
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/E69News/index.m3u8
+#EXTINF:0,Time 2 Time News
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/Time2Time/index.m3u8
+#EXTINF:0,PS News
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/PSNEWS/index.m3u8
+#EXTINF:0,Local TV
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/LocalTVNews/index.m3u8
+#EXTINF:0,Deccan Today Telugu
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/DeccanToday/index.m3u8
+#EXTINF:0,SR TV
+#EXTVLCOPT:network-caching=1000
+https://sanawebservice.co.in/srtv/video.m3u8
+#EXTINF:0,GNT HD News
+#EXTVLCOPT:network-caching=1000
+https://amigofx.com:1936/srkent/srkent/playlist.m3u8
+#EXTINF:0,Ayyappa TV
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/Manavooru/index.m3u8
+#EXTINF:0,SITI Telangana
+#EXTVLCOPT:network-caching=1000
+http://cloud.streamplay.in:1935/ccc/ccc/playlist.m3u8
+#EXTINF:0,Studio #EXTVLCOPT:network-caching=1000
+http://cloud.streamplay.in:1935/studio18/studio18/playlist.m3u8
+#EXTINF:0,GTPL
+#EXTVLCOPT:network-caching=1000
+http://cloud.streamplay.in:1935/gtpl/gtpl/playlist.m3u8
+#EXTINF:0,GTPL KARIMNAGAR
+#EXTVLCOPT:network-caching=1000
+http://cloud.streamplay.in:1935/samacomedy/samacomedy/playlist.m3u8
+#EXTINF:0,K6
+#EXTVLCOPT:network-caching=1000
+http://cloud.streamplay.in:1935/roshni/roshni/playlist.m3u8
+#EXTINF:0,ANN TV
+#EXTVLCOPT:network-caching=1000
+http://cloud.streamplay.in:1935/ammanews/ammanews/playlist.m3u8
+#EXTINF:0,TR9 News
+#EXTVLCOPT:network-caching=1000
+http://103.161.31.77:1935/tr9tv/myStream/playlist.m3u8
+#EXTINF:0,KCN
+#EXTVLCOPT:network-caching=1000
+https://cloud.kcncable.in/hls/kcn/index.m3u8
+#EXTINF:0,KCN Movies  #EXTVLCOPT:network-caching=1000
+https://cloud.kcncable.in/hls/kcnmovies/index.m3u8
+#EXTINF:0,KCN Classic  #EXTVLCOPT:network-caching=1000
+https://cloud.kcncable.in/hls/kcnclassic/index.m3u8
+#EXTINF:0,KCN Fun #EXTVLCOPT:network-caching=1000
+https://cloud.kcncable.in/hls/kcnfun/index.m3u8
+#EXTINF:0,KCN Music #EXTVLCOPT:network-caching=1000
+https://cloud.kcncable.in/hls/kcnmusic/index.m3u8
+#EXTINF:0,Prathyaksha  Local
+#EXTVLCOPT:network-caching=1000
+https://cloud.kcncable.in/hls/kcnprathyaksha/index.m3u8
+#EXTINF:0,19 TV News Telugu 
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/19TVNews/index.m3u8
+#EXTINF:0,3S News Telugu 
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/3SNEWS/index.m3u8
+#EXTINF:0,Bahujana News TV
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/BahujanaTV/index.m3u8
+#EXTINF:0,SV6 News
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/SV6/index.m3u8
+#EXTINF:0, RK Bhakti TV
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/RKBhakthiTV/index.m3u8
+#EXTINF:0,NS TV
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/NSTV/index.m3u8
+#EXTINF:0,DBR News
+#EXTVLCOPT:network-caching=1000
+http://telugusolutions.in:8088/dbr12/dbr12.m3u8
+#EXTINF:0,P News
+#EXTVLCOPT:network-caching=1000
+http://pnews.phoenixcreations.online/pnews/pnews/tracks-v1a1/index.m3u8
+#EXTINF:0,SRK HD  CITY CHANNEL
+#EXTVLCOPT:network-caching=1000
+https://server.streamwell.in/hls/srkcity.m3u8
+#EXTINF:0,V5 News 
+#EXTVLCOPT:network-caching=1000
+http://cloud.streamplay.in:1935/v5news/v5news/playlist.m3u8
+#EXTINF:0,Vihari TV
+#EXTVLCOPT:network-caching=1000
+http://viharitv.phoenixcreations.online:1935/viharitv/viharitv/chunklist_w714070156.m3u8
+#EXTINF:0,108 TV
+#EXTVLCOPT:network-caching=1000
+http://live.streamplay.in:1935/108tv/108tv/playlist.m3u8
+#EXTINF:0,Shreyas tv
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/ShreyasTV/index.m3u8
+#EXTINF:0,J News
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/JNews/index.m3u8
+#EXTINF:0,Kathalu
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/SSLCKathalu/index.m3u8
+#EXTINF:0,Mee TV News
+#EXTVLCOPT:network-caching=1000
+https://sharsolution.in/hls/meetv/meetv.m3u8
+#EXTINF:0,Jai Telangana TV 
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/JaiTelangana/index.m3u8
+#EXTINF:0,Tirumala HD
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/TirumalaHD/index.m3u8
+#EXTINF:0,INB Telugu 
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/INBtelugu/index.m3u8
+#EXTINF:0,GS
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/GSGrameena/index.m3u8
+#EXTINF:0,TG 24 TV 
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/TG24TV/index.m3u8
+#EXTINF:0,PCN HD
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/PCNHD/index.m3u8
+#EXTINF:0,S9 Channel 
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/S9News/index.m3u8
+#EXTINF:0,S90 News
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/S90News/index.m3u8
+#EXTINF:0,Bathukamma Multiplex 
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/ShakthiTV/index.m3u8
+#EXTINF:0,News AddA
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/NewsAdda/index.m3u8
+#EXTINF:0,Youp TV Veda
+#EXTVLCOPT:network-caching=1000
+https://yuppnimresmum.akamaized.net/28072023/smil:yupptvveda1.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+#EXTINF:0,Sree News
+#EXTVLCOPT:network-caching=1000
+https://vvsolutions.in/sreenews/sreenews.m3u8
+#EXTINF:0,Siti Cable Movies
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/DS9Kathalu/tracks-v1a1/mono.m3u8
+#EXTINF:0,AKSHARA  NEWS
+#EXTVLCOPT:network-caching=1000
+https://mumbai-edge.smartplaytv.in/AksharaNews/index.m3u8
+#EXTINF:0,A Sports HD
+#EXTVLCOPT:network-caching=1000
+https://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/index.m3u8
+#EXTINF:0,q_85 - w_250/dhome/posters/eabe701c-d2e5-4c98-bd0c-6f06e8537103.jpg" group-title="Telugu TV",Action Sports 1
+#EXTVLCOPT:network-caching=1000
+https://ottlive.dishhome.com.np/protected/vVnVkZ4Bnu3lGwDQJxH-/dash/manifest.mpd
+#EXTINF:0,q_85 - w_250/dhome/posters/3db6653d-d30e-465c-8ba5-ac5a5cb84b51.jpg" group-title="Telugu TV",Action Sports 2
+#EXTVLCOPT:network-caching=1000
+https://ottlive.dishhome.com.np/protected/BlnekZ4Bnu3lGwDQwBL2/dash/manifest.mpd
+#EXTINF:0,Ten sports  HD
+#EXTVLCOPT:network-caching=1000
+https://live.msnetworks.net/ten-sports/master.m3u8
+#EXTINF:0,F1 TV 
+#EXTVLCOPT:network-caching=1000
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/duqbirmk0d/out/v1/40f53c7cbc95498db3afd081c377d776/cenc.mpd
+#EXTINF:0,FANCODE 1
+#EXTVLCOPT:network-caching=1000
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
+#EXTINF:0,Willow Sports
+#EXTVLCOPT:network-caching=1000
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd
