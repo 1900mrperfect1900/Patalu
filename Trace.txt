@@ -1,27 +1,27 @@
-TRACE ,#genre#
-Trace TOCA, https://channels.trace.plus/Traceprod/TOCA/abr.m3u8
-Trace Brazil, https://channels.trace.plus/Traceprod/BRAZIL/abr.m3u8
-Trace SA, https://channels.trace.plus/Traceprod/URBAN_SA/abr.m3u8
-Trace Naija, https://channels.trace.plus/Traceprod/NAIJA/abr.m3u8
-Trace Ivoire, https://channels.trace.plus/Traceprod/TRACE_IVOIRE/abr.m3u8
-Trace Mziki, https://channels.trace.plus/Traceprod/MZIKI/abr.m3u8
-Trace Africa, https://channels.trace.plus/Traceprod/AFRICA_EN/abr.m3u8
-Trace Jama, https://channels.trace.plus/Traceprod/JAMA/abr.m3u8
-Trace UK, https://channels.trace.plus/Traceprod/UK_FAST/abr.m3u8
-Trace Gospel SA, https://channels.trace.plus/Traceprod/GOSPEL_SA/abr.m3u8
-Trace Muzika, https://channels.trace.plus/Traceprod/MUZIKA/abr.m3u8
-Trace International, https://channels.trace.plus/Traceprod/URBAN_INTER/abr.m3u8
-Trace Caribbean, https://channels.trace.plus/Traceprod/CARIBBEAN/abr.m3u8
-Trace Latina, https://channels.trace.plus/Traceprod/LATINA/abr.m3u8
-Trace France, https://channels.trace.plus/Traceprod/GOSPEL_FR/abr.m3u8
-Trace Ayiti, https://channels.trace.plus/Traceprod/AYITI/abr.m3u8
-Trace Kitoko, https://channels.trace.plus/Traceprod/KITOKO/abr.m3u8
-Trace Gospel ROA, https://channels.trace.plus/Traceprod/GOSPEL_ROA/abr.m3u8
-Trace MBOA, https://channels.trace.plus/Traceprod/MBOA/abr.m3u8
-Trace France, https://channels.trace.plus/Traceprod/AFRICA_FR/abr.m3u8
-Trace Africa, https://channels.trace.plus/Traceprod/URBAN_AFRIC_FR/abr.m3u8
-Trace Vanilla, https://channels.trace.plus/Traceprod/VANILLA/abr.m3u8
-Trace UF, https://channels.trace.plus/Traceprod/URBAN_FR/abr.m3u8
-Trace Teranga, https://channels.trace.plus/Traceprod/TERANGA/abr.m3u8
-Trace Sports, https://channels.trace.plus/Traceprod/TRACE_SPORT_STARS/abr.m3u8
-Trace DOM, https://channels.trace.plus/Traceprod/URBAN_DOM/abr.m3u8
+TRACE,#genre#
+Trace TOCA,https://channels.trace.plus/Traceprod/TOCA/abr.m3u8
+Trace Brazil,https://channels.trace.plus/Traceprod/BRAZIL/abr.m3u8
+Trace SA,https://channels.trace.plus/Traceprod/URBAN_SA/abr.m3u8
+Trace Naija,https://channels.trace.plus/Traceprod/NAIJA/abr.m3u8
+Trace Ivoire,https://channels.trace.plus/Traceprod/TRACE_IVOIRE/abr.m3u8
+Trace Mziki,https://channels.trace.plus/Traceprod/MZIKI/abr.m3u8
+Trace Africa,https://channels.trace.plus/Traceprod/AFRICA_EN/abr.m3u8
+Trace Jama,https://channels.trace.plus/Traceprod/JAMA/abr.m3u8
+Trace UK,https://channels.trace.plus/Traceprod/UK_FAST/abr.m3u8
+Trace Gospel SA,https://channels.trace.plus/Traceprod/GOSPEL_SA/abr.m3u8
+Trace Muzika,https://channels.trace.plus/Traceprod/MUZIKA/abr.m3u8
+Trace International,https://channels.trace.plus/Traceprod/URBAN_INTER/abr.m3u8
+Trace Caribbean,https://channels.trace.plus/Traceprod/CARIBBEAN/abr.m3u8
+Trace Latina,https://channels.trace.plus/Traceprod/LATINA/abr.m3u8
+Trace France,https://channels.trace.plus/Traceprod/GOSPEL_FR/abr.m3u8
+Trace Ayiti,https://channels.trace.plus/Traceprod/AYITI/abr.m3u8
+Trace Kitoko,https://channels.trace.plus/Traceprod/KITOKO/abr.m3u8
+Trace Gospel ROA,https://channels.trace.plus/Traceprod/GOSPEL_ROA/abr.m3u8
+Trace MBOA,https://channels.trace.plus/Traceprod/MBOA/abr.m3u8
+Trace France,https://channels.trace.plus/Traceprod/AFRICA_FR/abr.m3u8
+Trace Africa,https://channels.trace.plus/Traceprod/URBAN_AFRIC_FR/abr.m3u8
+Trace Vanilla,https://channels.trace.plus/Traceprod/VANILLA/abr.m3u8
+Trace UF,https://channels.trace.plus/Traceprod/URBAN_FR/abr.m3u8
+Trace Teranga,https://channels.trace.plus/Traceprod/TERANGA/abr.m3u8
+Trace Sports,https://channels.trace.plus/Traceprod/TRACE_SPORT_STARS/abr.m3u8
+Trace DOM,https://channels.trace.plus/Traceprod/URBAN_DOM/abr.m3u8
